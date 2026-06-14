@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.upcycleconnect.app-debug-81:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.upcycleconnect.app-main-83:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.upcycleconnect.app-debug-81:/xml_backup_rules.xml.flat",
+        "source": "com.upcycleconnect.app-main-83:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.upcycleconnect.app-debug-81:/font_plus_jakarta_sans.xml.flat",
+        "source": "com.upcycleconnect.app-main-83:/font/plus_jakarta_sans.xml"
+    },
+    {
+        "merged": "com.upcycleconnect.app-debug-81:/xml_network_security_config.xml.flat",
+        "source": "com.upcycleconnect.app-main-83:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.upcycleconnect.app-debug-81:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.upcycleconnect.app-main-83:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.upcycleconnect.app-debug-81:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.upcycleconnect.app-main-83:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.upcycleconnect.app-debug-81:/xml_data_extraction_rules.xml.flat",
+        "source": "com.upcycleconnect.app-main-83:/xml/data_extraction_rules.xml"
+    }
+]

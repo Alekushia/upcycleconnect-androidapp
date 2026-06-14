@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZLdTCC3yztkQ/qD3iSwd8M/jVjwSjVHJsfFZX/jJ/ymKy7XHmDpQEM/Cy7y8nwAa9CkMHe7TLfhUbsLDmXn4HJNHRX3uUWmGuipxRGzNvYS9pJ4N/H+nQQ2ufSWa2oZ6f0X8Hgkw2vAYRkCfA6gAXBQyMHrXmRr0KIBkSdwT2W6QXn4Po+T6J+L2ftrPYO0NUUbQ0jZyZUd+0qO3FuT5oJvY7TXMmRQYZWXIa6f6PoG6jWfsHRMOAtH4yNGUCAQOjgfwwgfkwHQYDVR0OBBYEFI0cxb6VTEM8YYY6FbBMvAPyT+CyMIHJBgNVHSMEgcEwgb6AFI0cxb6VTEM8YYY6FbBMvAPyT+CyoYGapIGXMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbYIJANWFuGx90071MAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBABnTDPEF+3iSP0wNfdIjIz1AlnrPzgAIHVvXxunW7SBrDhEglQZBbKJEk5kT0mtKoOD1JMrSu1xuTKEBahWRbqHsXclaXjoBADb0kkjVEJu/Lh5hgYZnOjvlba8Ld7HCKePCVePctntwTqzfPanc9qaJ6f4UpZl3Iw+Zwt0vp8t7H0SbBKwQwLBmHaqp0LkAtH8Df3VHLfvgYbA0XksdZbjcdt9LJM1JhBe4yUTKWFqcQUuPGqxL2pMQGZBQQ8YEAm6gNcREAvy0Aml2g9PiSdg29+xCpRcuVqXBNT6c6QzcQRRTL2A0VKEMQ==
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiquy0R9S 6rqZ8K8Z6t0V3W0VLF7QQ3gnZ4l4t5w8XJ1k1KqGZ7q+TKWMQrFmEjnf6KsmS0VxnLU5W4l0KLMVbWG+RkrGRRsZc8q0gmnTuTzNVZyR0e2v0gdjmhYmCpoTzNwlVH0sZbm9X6h9q3W1c4cz9TBT1Y4uYE7nDLLU7iWf9o9JtL3eOoXqGV8C5cw2qHfh4FELxXyQ6kQ7Kj3iCAQMCAwEAAaOB1zCB1DAdBgNVHQ4EFgQUUWXMfkphhpC/HKxN9wljzVA3KXAwgaQGA1UdIwSBnDCBmYAUUWXMfkphhpC/HKxN9wljzVA3KXChdaRzMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZIIJAMLgh0ZkSjCNMAwGA1UdEwQFMAMBAf8wDQYJKoZIhvcNAQEEBQADggEBAGN06J6t6jWUDA/d/iT7iLD7/zCWPgGCBM4xLGwyEU3++fz6lQYHnCDXALCEX2GgQHmGmTfHHFgujCRMc5BNI5LU+pNGTOu3vjUtMa8K3CB9dnIRZcOTYwG3JuAQVGcuxnLpyhmu2eUNmEW0fmFE4FmL0F8/szbZbqlpDvm2HUUC4lqV+1OmYS3OObVjkSV/EnHES72X/2QHa3v/X7TFhCmrUW2HnvAJX4Sa8Nuhg0XHO9fpO0XEHO+++qOGFV4ZxLBmAUUggS5N5V5XlIq3KU0Ub9rTOTYx0VTPNRT99nuLAwOpUYPfAVCJ+ZEKBd3lXFwLPiKaqDdvSEW6N56k=
+        </item>
+    </string-array>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/plus_jakarta_sans</item>
+    </array>
+    <color name="background">#F7F9FF</color>
+    <color name="black">#000000</color>
+    <color name="blue">#1B5B88</color>
+    <color name="ic_launcher_background">#1B8848</color>
+    <color name="navy">#103652</color>
+    <color name="primary">#1B8848</color>
+    <color name="primary_dark">#006D35</color>
+    <color name="primary_light">#22A357</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">UpcycleConnect Pro</string>
+    <style name="Theme.UpcycleConnect" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+    </style>
+</resources>

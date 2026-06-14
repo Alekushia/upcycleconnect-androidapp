@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.upcycleconnect.app.ui.prestations.PrestationsViewModel
