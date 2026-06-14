@@ -1,0 +1,1233 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:2:1-38:12
+INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:2:1-38:12
+INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:2:1-38:12
+INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:2:1-38:12
+MERGED from [com.onesignal:OneSignal:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a0dc178e03e189f3a26ffb8ca5e100ac/transformed/OneSignal-5.1.21/AndroidManifest.xml:2:1-9:12
+MERGED from [com.onesignal:in-app-messages:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/1d40b79d0b7d20fcdbae05705d2947c8/transformed/in-app-messages-5.1.21/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.browser:browser:1.8.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/ae40df800ef94e052f34534c9831c514/transformed/browser-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/e958f011ea6d87a4064f46cf93a547b4/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/64fa7728b303f23dc72f93451e31b0dd/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/9d7b2666a58ad27c919c81522e1edf92/transformed/navigation-common-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/5eea68bea518ffb8bd39c3097e53c6e6/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/a35770a5d67b13c968ac26cfc2985228/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/835d565d552f365828ee027c0077cbe8/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/8845eef3f761f9a1084c10a4b522fb2d/transformed/navigation-compose-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-permissions:0.36.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9528cea9966b75b4107e0a75745e5802/transformed/accompanist-permissions-0.36.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/ed7910b2fd8edb60bc36100eb43de3b8/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4bd12cc65f11af050f08e28a7d06fcd5/transformed/coil-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/91be6ba8607e71cc21e31f619f910632/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/fbac8fcd62d75b639750189ab256a960/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/d6640507e3c1a0d79bc2e9de2cde0a3c/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/ba896011c89221891bee4eb8901ae728/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6a00b08d6e960a6ca88a3cd4b1289089/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/e313d5449630b8c2840a1b8d8a95ec9d/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/b19577cea5815a84ed5e42e2f09ff269/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/b7eab1c7789dd6e0935854b544d69cf6/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/1998cca7246f442cfed42b8e51aec6a2/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/50e1b909161171457c99ace77fd652cf/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/2648da9ec46acb7e0e94101c8100a51f/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/06eddd57dd50c605c06f48aae27b2ab3/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/93bf431b9649630a579776626a684f0e/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/4cf8ca765c9e4e4e73e9854fac4c93a3/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:17:1-29:12
+MERGED from [com.google.dagger:hilt-android:2.56.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/59b766cd34a885beb591017bc7a96d08/transformed/hilt-android-2.56.1/AndroidManifest.xml:16:1-19:12
+MERGED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:2:1-114:12
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:17:1-66:12
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/36e52189368092175298a01a17168543/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:2:1-13:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6b52d5608e640886faf0412d3de9ebb7/transformed/play-services-stats-17.0.2/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/68f0823d6d442b493ce69626af14a029/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/1326cc2505d07bbada16f25c76af37e9/transformed/firebase-installations-interop-17.1.1/AndroidManifest.xml:15:1-19:12
+MERGED from [io.coil-kt:coil:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/e1d980209466200e4412bc9dc439d78a/transformed/coil-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/20a601156f3c52b505f440bac8410208/transformed/coil-base-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9f256ff6ac0ff0440ccce185bc85fbe0/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/a3c537a043a6b6b0ef8a81802ed8f297/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime-ktx:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/3b9088856376ade8f36c64d6523ce377/transformed/work-runtime-ktx-2.8.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:17:1-145:12
+MERGED from [com.onesignal:location:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/cd2977956403642ba0d5415d1683b365/transformed/location-5.1.21/AndroidManifest.xml:2:1-12:12
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:2:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/5604d754061fae16a079703a5f2752e9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/5930b6150fc6a4ac3f8ca6933a315f63/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/471bb4744d3e5d9a1a4d60ba6c0a9a50/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0d73cb6ac6521a87c20feae31523ab8e/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0281ec1b1e238f2d9a5910b5560a6825/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/ac72e87ac35b982733b9f7a156d3c9bc/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/b91f098cd4df1bdd913aac2c7ac47227/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd48c009e985f523df78db222e8fd7d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/80f4a236bd12e9ee4e5918f238ff261e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/ce4b7c4ba2a02b4ffe698ea98f7dd56c/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5a831b6cc541efbb1303019b9cb1b46c/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/d11a9abd283c5c46741bcd018aa259ad/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5ff1d81c84655f469cdbc5579c37b913/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/e9bd4fff3ae8f891831bd559ea338a67/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/c1182536937f964918df72ff00a50b71/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/b763dbaad4a8b25dfad836dde8ffc5db/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/f2ed96d1040cfd8765746ffe461a090a/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/046de999fe5ef88c87e32061c5ffe502/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/06c4c31056eef71e297b80c07257fab2/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/29691a6c4a7697b024d40bac55cee6d0/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/f568d5f76b4b1a88db17989d35deef7b/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/e7d7af7c85e34bfc84c259bc94eae97a/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/c72cb25f6945be55c3e8e3a88e36461b/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/312c89d1a3fc2e1f769de09e8feb1327/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d5d9aa655e89d9ef468c41a2cd309277/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/75bd30bd45fa1bf0bd07f39ee8e207cc/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/c44e423d9063a6dcae7dc56a6c667e27/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/9b3d9033e74c8f32d8dce8565b05838d/transformed/activity-compose-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/d1816c6a4d39baf5b77f74c2c4d5b901/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ef7534f6d5d4e7997138be5f41feea3/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/7603da041c01ca9ff4194f2c361d1588/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/6e17abf081306e53ce0f96168aee533c/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9eeb6eb709f82e46ac95a6f8faf6d46b/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/e5d01079977221e22f546e0e22f3e788/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/dd176fe3b63abe688add008b5332805b/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/2755ac21b92396041e7f635b748660fe/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/5d1071d61ce7d248c3aac7d09c6616e4/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fd29708e5b01b4895d1486448f0cfdff/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/65e76523ff8cb0940a35f3dd5e3e7fed/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/53c79088ae914f01def7ef5b23d31a16/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/1531726f3e30d56b95fc5a14d853a35f/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/42ef94874b1e6f8789c6d63ad5ef2785/transformed/sqlite-framework-2.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/54099bc017447028bb2bc916033860a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite:2.3.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/38c858ae32a3a75f37543daa324ec502/transformed/sqlite-2.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/a9326453825cf6a5b80305df08ec67be/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/cd24e8ca0a195f76c6ae84cdb18b1dd5/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d8381ebcade6ec77b460194cf5938de7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/2ed494b63724e53ef024cbff7bf288c6/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/b6c32014e6a7d2e07145b4eebc3a9413/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/2e4ed5d1ab71c9a37571d9c95409e785/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:15:1-33:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:15:1-37:12
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f8cddabfaa4bdd6eef9d428ada87ffc9/transformed/transport-api-3.1.0/AndroidManifest.xml:15:1-20:12
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9868816e0905211b2baf84f5f3557619/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-components:17.1.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/59cd776337f142b67b1083463e235d03/transformed/firebase-components-17.1.5/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3f0a1909e3fac8f9e026add95e1d48dc/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4ebf78b90ce02538dc1c4e08be86cfc7/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/08560d7393cac2e57e24524b4bb330f9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/91066669adcd10edc0d38249bc59829a/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.56.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/37311d69f60da3d8081a72df5e560169/transformed/dagger-lint-aar-2.56.1/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:5:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:8:5-67
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:9:5-67
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:9:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:25:5-67
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:5:22-64
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:6:5-77
+MERGED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:17:5-77
+MERGED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:17:5-77
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:23:5-77
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:23:5-77
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:6:22-74
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:7:5-76
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:7:22-73
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:8:5-10:38
+	android:maxSdkVersion
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:10:9-35
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:9:9-64
+application
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:12:5-36:19
+INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:12:5-36:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:22:5-27:19
+MERGED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:48:5-112:19
+MERGED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:48:5-112:19
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/36e52189368092175298a01a17168543/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/36e52189368092175298a01a17168543/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6b52d5608e640886faf0412d3de9ebb7/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6b52d5608e640886faf0412d3de9ebb7/transformed/play-services-stats-17.0.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/68f0823d6d442b493ce69626af14a029/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/68f0823d6d442b493ce69626af14a029/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:22:5-39:19
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:28:5-143:19
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:12:5-22:19
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:12:5-22:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/312c89d1a3fc2e1f769de09e8feb1327/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/312c89d1a3fc2e1f769de09e8feb1327/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/54099bc017447028bb2bc916033860a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/54099bc017447028bb2bc916033860a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d8381ebcade6ec77b460194cf5938de7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d8381ebcade6ec77b460194cf5938de7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:23:5-31:19
+MERGED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:23:5-31:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:25:5-39:19
+	android:extractNativeLibs
+		INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+	android:roundIcon
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:20:9-54
+	android:icon
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:17:9-43
+	android:networkSecurityConfig
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:19:9-69
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:21:9-35
+	android:label
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:18:9-41
+	android:fullBackupContent
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:16:9-54
+	tools:targetApi
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:24:9-29
+	android:allowBackup
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:14:9-35
+	android:theme
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:22:9-52
+	android:dataExtractionRules
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:15:9-65
+	android:usesCleartextTraffic
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:23:9-44
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:13:9-42
+activity#com.upcycleconnect.app.MainActivity
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:26:9-35:20
+	android:label
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:29:13-45
+	android:exported
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:28:13-36
+	android:theme
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:30:13-56
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:27:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:31:13-34:29
+action#android.intent.action.MAIN
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:32:17-69
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:32:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:33:17-77
+	android:name
+		ADDED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml:33:27-74
+uses-sdk
+INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+MERGED from [com.onesignal:OneSignal:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a0dc178e03e189f3a26ffb8ca5e100ac/transformed/OneSignal-5.1.21/AndroidManifest.xml:5:5-7:41
+MERGED from [com.onesignal:OneSignal:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a0dc178e03e189f3a26ffb8ca5e100ac/transformed/OneSignal-5.1.21/AndroidManifest.xml:5:5-7:41
+MERGED from [com.onesignal:in-app-messages:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/1d40b79d0b7d20fcdbae05705d2947c8/transformed/in-app-messages-5.1.21/AndroidManifest.xml:5:5-7:41
+MERGED from [com.onesignal:in-app-messages:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/1d40b79d0b7d20fcdbae05705d2947c8/transformed/in-app-messages-5.1.21/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.browser:browser:1.8.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/ae40df800ef94e052f34534c9831c514/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.8.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/ae40df800ef94e052f34534c9831c514/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/e958f011ea6d87a4064f46cf93a547b4/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/e958f011ea6d87a4064f46cf93a547b4/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/64fa7728b303f23dc72f93451e31b0dd/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/64fa7728b303f23dc72f93451e31b0dd/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/9d7b2666a58ad27c919c81522e1edf92/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/9d7b2666a58ad27c919c81522e1edf92/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/5eea68bea518ffb8bd39c3097e53c6e6/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/5eea68bea518ffb8bd39c3097e53c6e6/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/a35770a5d67b13c968ac26cfc2985228/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/a35770a5d67b13c968ac26cfc2985228/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/835d565d552f365828ee027c0077cbe8/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/835d565d552f365828ee027c0077cbe8/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/8845eef3f761f9a1084c10a4b522fb2d/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/8845eef3f761f9a1084c10a4b522fb2d/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-permissions:0.36.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9528cea9966b75b4107e0a75745e5802/transformed/accompanist-permissions-0.36.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-permissions:0.36.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9528cea9966b75b4107e0a75745e5802/transformed/accompanist-permissions-0.36.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/ed7910b2fd8edb60bc36100eb43de3b8/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/ed7910b2fd8edb60bc36100eb43de3b8/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4bd12cc65f11af050f08e28a7d06fcd5/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4bd12cc65f11af050f08e28a7d06fcd5/transformed/coil-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/91be6ba8607e71cc21e31f619f910632/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/91be6ba8607e71cc21e31f619f910632/transformed/coil-compose-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/fbac8fcd62d75b639750189ab256a960/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/fbac8fcd62d75b639750189ab256a960/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/d6640507e3c1a0d79bc2e9de2cde0a3c/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/d6640507e3c1a0d79bc2e9de2cde0a3c/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/ba896011c89221891bee4eb8901ae728/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/ba896011c89221891bee4eb8901ae728/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6a00b08d6e960a6ca88a3cd4b1289089/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6a00b08d6e960a6ca88a3cd4b1289089/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/e313d5449630b8c2840a1b8d8a95ec9d/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/e313d5449630b8c2840a1b8d8a95ec9d/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/b19577cea5815a84ed5e42e2f09ff269/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/b19577cea5815a84ed5e42e2f09ff269/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/b7eab1c7789dd6e0935854b544d69cf6/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/b7eab1c7789dd6e0935854b544d69cf6/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/1998cca7246f442cfed42b8e51aec6a2/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/1998cca7246f442cfed42b8e51aec6a2/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/50e1b909161171457c99ace77fd652cf/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/50e1b909161171457c99ace77fd652cf/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/2648da9ec46acb7e0e94101c8100a51f/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/2648da9ec46acb7e0e94101c8100a51f/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/06eddd57dd50c605c06f48aae27b2ab3/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/06eddd57dd50c605c06f48aae27b2ab3/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/93bf431b9649630a579776626a684f0e/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/93bf431b9649630a579776626a684f0e/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/4cf8ca765c9e4e4e73e9854fac4c93a3/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/4cf8ca765c9e4e4e73e9854fac4c93a3/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.56.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/59b766cd34a885beb591017bc7a96d08/transformed/hilt-android-2.56.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.56.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/59b766cd34a885beb591017bc7a96d08/transformed/hilt-android-2.56.1/AndroidManifest.xml:18:3-42
+MERGED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:5:5-7:41
+MERGED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/36e52189368092175298a01a17168543/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/36e52189368092175298a01a17168543/transformed/firebase-iid-interop-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6b52d5608e640886faf0412d3de9ebb7/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/6b52d5608e640886faf0412d3de9ebb7/transformed/play-services-stats-17.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/68f0823d6d442b493ce69626af14a029/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/68f0823d6d442b493ce69626af14a029/transformed/firebase-measurement-connector-19.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/1326cc2505d07bbada16f25c76af37e9/transformed/firebase-installations-interop-17.1.1/AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/1326cc2505d07bbada16f25c76af37e9/transformed/firebase-installations-interop-17.1.1/AndroidManifest.xml:17:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/e1d980209466200e4412bc9dc439d78a/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/e1d980209466200e4412bc9dc439d78a/transformed/coil-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/20a601156f3c52b505f440bac8410208/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/20a601156f3c52b505f440bac8410208/transformed/coil-base-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9f256ff6ac0ff0440ccce185bc85fbe0/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9f256ff6ac0ff0440ccce185bc85fbe0/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/a3c537a043a6b6b0ef8a81802ed8f297/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/a3c537a043a6b6b0ef8a81802ed8f297/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/3b9088856376ade8f36c64d6523ce377/transformed/work-runtime-ktx-2.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/3b9088856376ade8f36c64d6523ce377/transformed/work-runtime-ktx-2.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:21:5-44
+MERGED from [com.onesignal:location:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/cd2977956403642ba0d5415d1683b365/transformed/location-5.1.21/AndroidManifest.xml:8:5-10:41
+MERGED from [com.onesignal:location:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/cd2977956403642ba0d5415d1683b365/transformed/location-5.1.21/AndroidManifest.xml:8:5-10:41
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:4:5-6:41
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:4:5-6:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/5604d754061fae16a079703a5f2752e9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/5604d754061fae16a079703a5f2752e9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/5930b6150fc6a4ac3f8ca6933a315f63/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/5930b6150fc6a4ac3f8ca6933a315f63/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/471bb4744d3e5d9a1a4d60ba6c0a9a50/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/471bb4744d3e5d9a1a4d60ba6c0a9a50/transformed/emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0d73cb6ac6521a87c20feae31523ab8e/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0d73cb6ac6521a87c20feae31523ab8e/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0281ec1b1e238f2d9a5910b5560a6825/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0281ec1b1e238f2d9a5910b5560a6825/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/ac72e87ac35b982733b9f7a156d3c9bc/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/ac72e87ac35b982733b9f7a156d3c9bc/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/b91f098cd4df1bdd913aac2c7ac47227/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/b91f098cd4df1bdd913aac2c7ac47227/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd48c009e985f523df78db222e8fd7d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd48c009e985f523df78db222e8fd7d/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/80f4a236bd12e9ee4e5918f238ff261e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/80f4a236bd12e9ee4e5918f238ff261e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/ce4b7c4ba2a02b4ffe698ea98f7dd56c/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/ce4b7c4ba2a02b4ffe698ea98f7dd56c/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5a831b6cc541efbb1303019b9cb1b46c/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5a831b6cc541efbb1303019b9cb1b46c/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/d11a9abd283c5c46741bcd018aa259ad/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/d11a9abd283c5c46741bcd018aa259ad/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5ff1d81c84655f469cdbc5579c37b913/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5ff1d81c84655f469cdbc5579c37b913/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/e9bd4fff3ae8f891831bd559ea338a67/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/e9bd4fff3ae8f891831bd559ea338a67/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/c1182536937f964918df72ff00a50b71/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/c1182536937f964918df72ff00a50b71/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/b763dbaad4a8b25dfad836dde8ffc5db/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/b763dbaad4a8b25dfad836dde8ffc5db/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/f2ed96d1040cfd8765746ffe461a090a/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/f2ed96d1040cfd8765746ffe461a090a/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/046de999fe5ef88c87e32061c5ffe502/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/046de999fe5ef88c87e32061c5ffe502/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/06c4c31056eef71e297b80c07257fab2/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/06c4c31056eef71e297b80c07257fab2/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/29691a6c4a7697b024d40bac55cee6d0/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/29691a6c4a7697b024d40bac55cee6d0/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/f568d5f76b4b1a88db17989d35deef7b/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/f568d5f76b4b1a88db17989d35deef7b/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/e7d7af7c85e34bfc84c259bc94eae97a/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/e7d7af7c85e34bfc84c259bc94eae97a/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/c72cb25f6945be55c3e8e3a88e36461b/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/c72cb25f6945be55c3e8e3a88e36461b/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/312c89d1a3fc2e1f769de09e8feb1327/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/312c89d1a3fc2e1f769de09e8feb1327/transformed/play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d5d9aa655e89d9ef468c41a2cd309277/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d5d9aa655e89d9ef468c41a2cd309277/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/75bd30bd45fa1bf0bd07f39ee8e207cc/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/75bd30bd45fa1bf0bd07f39ee8e207cc/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/c44e423d9063a6dcae7dc56a6c667e27/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/c44e423d9063a6dcae7dc56a6c667e27/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/9b3d9033e74c8f32d8dce8565b05838d/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/alekushia/.gradle/caches/9.2.1/transforms/9b3d9033e74c8f32d8dce8565b05838d/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/d1816c6a4d39baf5b77f74c2c4d5b901/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/d1816c6a4d39baf5b77f74c2c4d5b901/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ef7534f6d5d4e7997138be5f41feea3/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ef7534f6d5d4e7997138be5f41feea3/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/7603da041c01ca9ff4194f2c361d1588/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/7603da041c01ca9ff4194f2c361d1588/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/6e17abf081306e53ce0f96168aee533c/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/6e17abf081306e53ce0f96168aee533c/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9eeb6eb709f82e46ac95a6f8faf6d46b/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9eeb6eb709f82e46ac95a6f8faf6d46b/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/e5d01079977221e22f546e0e22f3e788/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/e5d01079977221e22f546e0e22f3e788/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/dd176fe3b63abe688add008b5332805b/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/dd176fe3b63abe688add008b5332805b/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/2755ac21b92396041e7f635b748660fe/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/2755ac21b92396041e7f635b748660fe/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/5d1071d61ce7d248c3aac7d09c6616e4/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/5d1071d61ce7d248c3aac7d09c6616e4/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fd29708e5b01b4895d1486448f0cfdff/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fd29708e5b01b4895d1486448f0cfdff/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/65e76523ff8cb0940a35f3dd5e3e7fed/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/65e76523ff8cb0940a35f3dd5e3e7fed/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/53c79088ae914f01def7ef5b23d31a16/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/53c79088ae914f01def7ef5b23d31a16/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/1531726f3e30d56b95fc5a14d853a35f/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/1531726f3e30d56b95fc5a14d853a35f/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/42ef94874b1e6f8789c6d63ad5ef2785/transformed/sqlite-framework-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/42ef94874b1e6f8789c6d63ad5ef2785/transformed/sqlite-framework-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/54099bc017447028bb2bc916033860a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/54099bc017447028bb2bc916033860a3/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite:2.3.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/38c858ae32a3a75f37543daa324ec502/transformed/sqlite-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/38c858ae32a3a75f37543daa324ec502/transformed/sqlite-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/a9326453825cf6a5b80305df08ec67be/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/a9326453825cf6a5b80305df08ec67be/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/cd24e8ca0a195f76c6ae84cdb18b1dd5/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/cd24e8ca0a195f76c6ae84cdb18b1dd5/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d8381ebcade6ec77b460194cf5938de7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d8381ebcade6ec77b460194cf5938de7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/2ed494b63724e53ef024cbff7bf288c6/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/2ed494b63724e53ef024cbff7bf288c6/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/b6c32014e6a7d2e07145b4eebc3a9413/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/b6c32014e6a7d2e07145b4eebc3a9413/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/2e4ed5d1ab71c9a37571d9c95409e785/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/2e4ed5d1ab71c9a37571d9c95409e785/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f8cddabfaa4bdd6eef9d428ada87ffc9/transformed/transport-api-3.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f8cddabfaa4bdd6eef9d428ada87ffc9/transformed/transport-api-3.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9868816e0905211b2baf84f5f3557619/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/9868816e0905211b2baf84f5f3557619/transformed/firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:17.1.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/59cd776337f142b67b1083463e235d03/transformed/firebase-components-17.1.5/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:17.1.5] /Users/alekushia/.gradle/caches/9.2.1/transforms/59cd776337f142b67b1083463e235d03/transformed/firebase-components-17.1.5/AndroidManifest.xml:18:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3f0a1909e3fac8f9e026add95e1d48dc/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3f0a1909e3fac8f9e026add95e1d48dc/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4ebf78b90ce02538dc1c4e08be86cfc7/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4ebf78b90ce02538dc1c4e08be86cfc7/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/08560d7393cac2e57e24524b4bb330f9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/08560d7393cac2e57e24524b4bb330f9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/91066669adcd10edc0d38249bc59829a/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/91066669adcd10edc0d38249bc59829a/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:dagger-lint-aar:2.56.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/37311d69f60da3d8081a72df5e560169/transformed/dagger-lint-aar-2.56.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.56.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/37311d69f60da3d8081a72df5e560169/transformed/dagger-lint-aar-2.56.1/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/alekushia/Documents/ESGI/2A4/projet annuel/upcycleconnect/mobile/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/015b3921c350a5e102661b60201ef1a3/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.8.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/0fd1711bbbe4f212e372568d0ea9b236/transformed/ui-test-manifest-1.8.2/AndroidManifest.xml:24:13-63
+permission#${applicationId}.permission.C2D_MESSAGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:10:5-12:47
+	android:protectionLevel
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:12:9-44
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:11:9-63
+permission#com.upcycleconnect.app.permission.C2D_MESSAGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:10:5-12:47
+	android:protectionLevel
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:12:9-44
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:11:9-63
+uses-permission#${applicationId}.permission.C2D_MESSAGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:14:5-79
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:14:22-76
+uses-permission#com.upcycleconnect.app.permission.C2D_MESSAGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:14:5-79
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:14:22-76
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:18:5-68
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:24:5-68
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:9:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:9:5-68
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:23:5-68
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:18:22-65
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:19:5-82
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:26:5-82
+MERGED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:26:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:11:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:11:5-82
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:19:22-79
+uses-permission#android.permission.VIBRATE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:24:5-66
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:24:22-63
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:29:5-81
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:25:5-81
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:29:22-78
+uses-permission#com.sec.android.provider.badge.permission.READ
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:31:5-86
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:31:22-83
+uses-permission#com.sec.android.provider.badge.permission.WRITE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:32:5-87
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:32:22-84
+uses-permission#com.htc.launcher.permission.READ_SETTINGS
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:33:5-81
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:33:22-78
+uses-permission#com.htc.launcher.permission.UPDATE_SHORTCUT
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:34:5-83
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:34:22-80
+uses-permission#com.sonyericsson.home.permission.BROADCAST_BADGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:35:5-88
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:35:22-85
+uses-permission#com.sonymobile.home.permission.PROVIDER_INSERT_BADGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:36:5-92
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:36:22-89
+uses-permission#com.anddoes.launcher.permission.UPDATE_COUNT
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:37:5-84
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:37:22-81
+uses-permission#com.majeur.launcher.permission.UPDATE_BADGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:38:5-83
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:38:22-80
+uses-permission#com.huawei.android.launcher.permission.CHANGE_BADGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:39:5-91
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:39:22-88
+uses-permission#com.huawei.android.launcher.permission.READ_SETTINGS
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:40:5-92
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:40:22-89
+uses-permission#com.huawei.android.launcher.permission.WRITE_SETTINGS
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:41:5-93
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:41:22-90
+uses-permission#android.permission.READ_APP_BADGE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:42:5-73
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:42:22-70
+uses-permission#com.oppo.launcher.permission.READ_SETTINGS
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:43:5-82
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:43:22-79
+uses-permission#com.oppo.launcher.permission.WRITE_SETTINGS
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:44:5-83
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:44:22-80
+uses-permission#me.everything.badger.permission.BADGE_COUNT_READ
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:45:5-88
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:45:22-85
+uses-permission#me.everything.badger.permission.BADGE_COUNT_WRITE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:46:5-89
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:46:22-86
+receiver#com.onesignal.notifications.receivers.FCMBroadcastReceiver
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:49:9-60:20
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:51:13-36
+	android:permission
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:52:13-73
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:50:13-86
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE+category:name:${applicationId}
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:55:13-59:29
+	android:priority
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:55:28-50
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE+category:name:com.upcycleconnect.app
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:55:13-59:29
+	android:priority
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:55:28-50
+action#com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:56:17-81
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:56:25-78
+category#${applicationId}
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:58:17-61
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:58:27-58
+category#com.upcycleconnect.app
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:58:17-61
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:58:27-58
+service#com.onesignal.notifications.services.HmsMessageServiceOneSignal
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:62:9-68:19
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:64:13-37
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:63:13-91
+intent-filter#action:name:com.huawei.push.action.MESSAGING_EVENT
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:65:13-67:29
+action#com.huawei.push.action.MESSAGING_EVENT
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:66:17-81
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:66:25-78
+activity#com.onesignal.notifications.activities.NotificationOpenedActivityHMS
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:70:9-78:20
+	android:noHistory
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:73:13-37
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:72:13-36
+	android:theme
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:74:13-72
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:71:13-96
+intent-filter#action:name:android.intent.action.VIEW
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:75:13-77:29
+action#android.intent.action.VIEW
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:76:17-69
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:76:25-66
+receiver#com.onesignal.notifications.receivers.NotificationDismissReceiver
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:80:9-82:39
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:82:13-36
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:81:13-93
+receiver#com.onesignal.notifications.receivers.BootUpReceiver
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:83:9-90:20
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:85:13-36
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:84:13-80
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.QUICKBOOT_POWERON
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:86:13-89:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:87:17-79
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:87:25-76
+action#android.intent.action.QUICKBOOT_POWERON
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:88:17-82
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:88:25-79
+receiver#com.onesignal.notifications.receivers.UpgradeReceiver
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:91:9-97:20
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:93:13-36
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:92:13-81
+intent-filter#action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:94:13-96:29
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:95:17-84
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:95:25-81
+activity#com.onesignal.notifications.activities.NotificationOpenedActivity
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:99:9-105:75
+	android:excludeFromRecents
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:101:13-46
+	android:noHistory
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:103:13-37
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:102:13-36
+	android:theme
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:105:13-72
+	android:taskAffinity
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:104:13-36
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:100:13-93
+activity#com.onesignal.notifications.activities.NotificationOpenedActivityAndroid22AndOlder
+ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:106:9-111:75
+	android:excludeFromRecents
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:108:13-46
+	android:noHistory
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:110:13-37
+	android:exported
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:109:13-36
+	android:theme
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:111:13-72
+	android:name
+		ADDED from [com.onesignal:notifications:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/78fd602ca17c426d029849ce9982b5f1/transformed/notifications-5.1.21/AndroidManifest.xml:107:13-110
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/aa7145ad154687c697c65f7f6e720358/transformed/play-services-cloud-messaging-17.1.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:7:5-79
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:24:5-79
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:10:5-79
+MERGED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:22:22-76
+receiver#com.google.firebase.iid.FirebaseInstanceIdReceiver
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:29:9-40:20
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:31:13-36
+	android:permission
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:32:13-73
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:30:13-78
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:33:13-35:29
+meta-data#com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:37:13-39:40
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:39:17-37
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:38:17-92
+service#com.google.firebase.messaging.FirebaseMessagingService
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:46:9-53:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:49:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:48:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:47:13-82
+intent-filter#action:name:com.google.firebase.MESSAGING_EVENT
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:50:13-52:29
+	android:priority
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:50:28-51
+action#com.google.firebase.MESSAGING_EVENT
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:51:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:51:25-75
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:24:9-30:19
+MERGED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:24:9-30:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:56:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:55:13-84
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:57:13-59:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:59:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:58:17-122
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar
+ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:60:13-62:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:62:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:23.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/0b5dafb7a45ba333e8d7d7b8914e24b6/transformed/firebase-messaging-23.4.0/AndroidManifest.xml:61:17-119
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/0c15744f5946f0208f818f1acd627eb0/transformed/play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:17.2.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/3d0b638e9b490d6ef95ebaef8fa4c21e/transformed/firebase-installations-17.2.0/AndroidManifest.xml:19:17-127
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/862f4a5e97fafb39ddf033e6243e6a23/transformed/firebase-common-ktx-20.4.2/AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:20.4.2] /Users/alekushia/.gradle/caches/9.2.1/transforms/dae0caed3c02a860a3f8c9f0bfe03ab7/transformed/firebase-common-20.4.2/AndroidManifest.xml:36:17-109
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:26:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d8381ebcade6ec77b460194cf5938de7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/d8381ebcade6ec77b460194cf5938de7/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:33:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:31:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.8.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/baa557b427f65dc5a7101bea78a89c24/transformed/work-runtime-2.8.1/AndroidManifest.xml:140:25-85
+service#com.onesignal.core.services.SyncJobService
+ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:13:9-16:72
+	android:exported
+		ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:15:13-37
+	android:permission
+		ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:16:13-69
+	android:name
+		ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:14:13-70
+activity#com.onesignal.core.activities.PermissionsActivity
+ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:18:9-21:75
+	android:exported
+		ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:20:13-37
+	android:theme
+		ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:21:13-72
+	android:name
+		ADDED from [com.onesignal:core:5.1.21] /Users/alekushia/.gradle/caches/9.2.1/transforms/a7718969d895b4a1d0f500ceb64db876/transformed/core-5.1.21/AndroidManifest.xml:19:13-77
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/f7aec3d327ada92e1803bb68d83ad195/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/490f7c3c7636728aa0f69c29897f388b/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/69cbb113f3a71a67d1028e887e3057ae/transformed/play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.upcycleconnect.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.upcycleconnect.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/alekushia/.gradle/caches/9.2.1/transforms/f4737f1623dff9d8e08611062519783b/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.5.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/fe75e6e5998d9a27be8a0f498190cda3/transformed/room-runtime-2.5.0/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/alekushia/.gradle/caches/9.2.1/transforms/4e540e049e79d68ab56e7443501be18d/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+meta-data#com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar
+ADDED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:27:13-29:85
+	android:value
+		ADDED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:29:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-datatransport:18.1.7] /Users/alekushia/.gradle/caches/9.2.1/transforms/5cdef8e5c76006e3c25a853392d40a03/transformed/firebase-datatransport-18.1.7/AndroidManifest.xml:28:17-115
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:29:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:31:13-33:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:33:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/bd742fdafc255876384dbfe49aae9789/transformed/transport-backend-cct-3.1.8/AndroidManifest.xml:32:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.8] /Users/alekushia/.gradle/caches/9.2.1/transforms/0ad6d9d921c0c4899ac48142f52d58d9/transformed/transport-runtime-3.1.8/AndroidManifest.xml:33:13-132
