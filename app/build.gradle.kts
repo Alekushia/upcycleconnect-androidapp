@@ -61,11 +61,9 @@ kapt {
 }
 
 dependencies {
-    // Core
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
 
-    // Compose BOM
     implementation(platform("androidx.compose:compose-bom:2025.05.01"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.ui:ui-graphics")
@@ -74,39 +72,29 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.activity:activity-compose:1.9.3")
 
-    // Navigation
     implementation("androidx.navigation:navigation-compose:2.8.5")
 
-    // Hilt
     implementation("com.google.dagger:hilt-android:2.56.1")
     kapt("com.google.dagger:hilt-android-compiler:2.56.1")
     implementation("androidx.hilt:hilt-navigation-compose:1.2.0")
 
-    // Networking
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
     implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 
-    // Image loading
     implementation("io.coil-kt:coil-compose:2.7.0")
 
-    // Local storage
     implementation("androidx.datastore:datastore-preferences:1.1.2")
 
-    // Permissions
     implementation("com.google.accompanist:accompanist-permissions:0.36.0")
 
-    // Lifecycle
     implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
 
-    // Browser (Stripe redirect)
     implementation("androidx.browser:browser:1.8.0")
 
-    // QR code
     implementation("com.google.zxing:core:3.5.3")
 
-    // OneSignal Push Notifications
     implementation("com.onesignal:OneSignal:5.1.21")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
